@@ -3,35 +3,29 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
-# [1.11.0](https://github.com/DFXswiss/packages/compare/@dfx.swiss/react@1.10.1-beta.0...@dfx.swiss/react@1.11.0) (2026-12-01)
-
+# [1.12.0-beta.0](https://github.com/DFXswiss/packages/compare/@dfx.swiss/react@1.8.4...@dfx.swiss/react@1.12.0-beta.0) (2026-12-03)
 
 ### Features
 
-* **core,wallet,react:** add the wallet-api client and Bitcoin send ([#271](https://github.com/DFXswiss/packages/issues/271)) ([ed8d403](https://github.com/DFXswiss/packages/commit/ed8d4039ab639b73e3ba6a2bbe00c7eb16e7187f))
+- **core,react:** add the merchant info call ([#256](https://github.com/DFXswiss/packages/issues/256)) ([f922082](https://github.com/DFXswiss/packages/commit/f9220826c8a2eb13b2752beb09c712e6b3be800a))
+- **core,react:** add the sell address check call ([#262](https://github.com/DFXswiss/packages/issues/262)) ([14e31f8](https://github.com/DFXswiss/packages/commit/14e31f8c214af6f489d143b64c684b45aa9ed3a6))
+- **core,wallet,react:** add the wallet-api client and Bitcoin send ([#271](https://github.com/DFXswiss/packages/issues/271)) ([ed8d403](https://github.com/DFXswiss/packages/commit/ed8d4039ab639b73e3ba6a2bbe00c7eb16e7187f))
 
+# [1.11.0](https://github.com/DFXswiss/packages/compare/@dfx.swiss/react@1.10.1-beta.0...@dfx.swiss/react@1.11.0) (2026-12-01)
 
+### Features
 
-
+- **core,wallet,react:** add the wallet-api client and Bitcoin send ([#271](https://github.com/DFXswiss/packages/issues/271)) ([ed8d403](https://github.com/DFXswiss/packages/commit/ed8d4039ab639b73e3ba6a2bbe00c7eb16e7187f))
 
 # [1.11.0-beta.0](https://github.com/DFXswiss/packages/compare/@dfx.swiss/react@1.10.1-beta.0...@dfx.swiss/react@1.11.0-beta.0) (2026-11-28)
 
-
 ### Features
 
-* **core,wallet,react:** add the wallet-api client and Bitcoin send ([#271](https://github.com/DFXswiss/packages/issues/271)) ([ed8d403](https://github.com/DFXswiss/packages/commit/ed8d4039ab639b73e3ba6a2bbe00c7eb16e7187f))
-
-
-
-
+- **core,wallet,react:** add the wallet-api client and Bitcoin send ([#271](https://github.com/DFXswiss/packages/issues/271)) ([ed8d403](https://github.com/DFXswiss/packages/commit/ed8d4039ab639b73e3ba6a2bbe00c7eb16e7187f))
 
 ## [1.10.1-beta.1](https://github.com/DFXswiss/packages/compare/@dfx.swiss/react@1.10.1-beta.0...@dfx.swiss/react@1.10.1-beta.1) (2026-11-23)
 
 **Note:** Version bump only for package @dfx.swiss/react
-
-
-
-
 
 ## [1.10.1-beta.0](https://github.com/DFXswiss/packages/compare/@dfx.swiss/react@1.10.0...@dfx.swiss/react@1.10.1-beta.0) (2026-11-17)
 
